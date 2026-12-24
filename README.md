@@ -3,6 +3,8 @@
   <img src="assets/header-light.svg" width="100%" alt="Four record arrangements of points in a disk, a convex region, a square and a triangle, with some of their smallest triangles filled">
 </picture>
 
+*Four Heilbronn configurations from our December 2026 search. The purple shapes are the smallest-area triangles; the goal is to make that minimum as large as possible. [Public configurations and records](https://math.tejstead.com/heilbronn/).*
+
 # BIOS × Delirium Research Lab
 
 **AI-assisted discovery, built in the open.**
@@ -14,7 +16,7 @@ Our goal is to make discovery more accessible, from mathematics and reliable AI 
 ## From questions to discoveries
 
 - **Discrete geometry.** An explicit construction of $m^2$ half-dimensional subspaces in $\mathbb{R}^m$ for every positive even $m$, attaining the orthoplex bound. Exact optimal packings of 50 four-dimensional subspaces in $\mathbb{R}^9$ and 70 in $\mathbb{R}^{11}$. [Proofs and certificates](https://github.com/BIOSxDELIRIUM/records-and-proofs) · [Henry Cohn's reference table](https://cohn.mit.edu/grassmannian/) · [Lean 4 and nanoda verification](https://github.com/BIOSxDELIRIUM/records-and-proofs/actions/runs/51279811834).
-- **Heilbronn's triangle problem.** A one-founder lab working with Claude Opus 5.6 reached second place by active entries on the public leaderboard, alongside established researchers. Our first 100 improvements were accepted across 81 problem variants in 8 hours and 21 minutes on 22 December 2026. Follow the evolving [public leaderboard](https://math.tejstead.com/heilbronn/leaderboard/) and [Sky of Records](https://biosxdelirium.github.io/sky-of-records/). The illustration above shows four of our configurations.
+- **Heilbronn's triangle problem.** A one-founder lab working with Claude Opus 5.6 reached second place by active entries on the public leaderboard, alongside established researchers. Our first 100 improvements were accepted across 81 problem variants in 8 hours and 21 minutes on 22 December 2026. Follow the evolving [public leaderboard](https://math.tejstead.com/heilbronn/leaderboard/) and [Sky of Records](https://biosxdelirium.github.io/sky-of-records/).
 - **Reliable numerical computing.** Formal specifications of low-precision arithmetic and measured numerical discrepancies in MLX, with a tested candidate correction. [Numerical verification and measurements](https://github.com/BIOSxDELIRIUM/mxfp4-silicon-proof).
 
 ## Explore our work
