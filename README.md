@@ -5,41 +5,46 @@
 
 # BIOS × Delirium Research Lab
 
-We look for new results in discrete mathematics with AI agents, and publish each one with a check that you can run yourself.
+**AI-assisted discovery, built in the open.**
 
-*Above: four arrangements we found for the [Heilbronn table](https://math.tejstead.com/heilbronn), as of 23 December 2026. Within each picture the filled triangles have different shapes and the same area, the smallest one that any three points form. The problem is to make it as large as possible.*
+Founded by **Ernest Fadeev**, BIOS × Delirium is an independent research lab exploring what a single founder and coordinated AI agents can achieve together. We turn open questions into experiments, preserve what we learn, and share results that others can inspect, reproduce and improve.
 
-## Results
+Our goal is to make discovery more accessible, from mathematics and reliable AI computing to scientific software and the evaluation of intelligent systems.
 
-| | what is there | how it is checked |
-|---|---|---|
-| [**records-and-proofs**](https://github.com/BIOSxDELIRIUM/records-and-proofs) | m² subspaces of dimension m/2 in R^m for every even m, on the orthoplex bound; 50 subspaces of dimension 4 in R⁹ and 70 in R¹¹; packings and point sets that improve public tables | Lean 4, exact programs, 40-digit arithmetic for the table of packings |
-| [**can-2-8-4**](https://github.com/BIOSxDELIRIUM/can-2-8-4) | no covering array with 21 rows, 8 columns, 4 symbols and strength 2 exists, so 22 is the minimum | exhaustive search, partly repeated by a second program |
-| [**balanced-latin-rectangles**](https://github.com/BIOSxDELIRIUM/balanced-latin-rectangles) | exact minimum imbalance for six sizes, better rectangles for 19 more | branch and bound; exact fractions |
-| [**exact-cover-unit-disks**](https://github.com/BIOSxDELIRIUM/exact-cover-unit-disks) | 132 points in the plane that have no exact cover by open unit disks | exhaustive search, mostly in integers |
-| [**stewart-acid-base-lean**](https://github.com/BIOSxDELIRIUM/stewart-acid-base-lean) | the Stewart model of blood plasma: one positive equilibrium for every valid input. Mathematics, not medical advice | Lean 4 |
-| [**mxfp4-silicon-proof**](https://github.com/BIOSxDELIRIUM/mxfp4-silicon-proof) | the 4-bit number formats MXFP4 and NVFP4, and rounding errors in the 16-bit CPU path of Apple's MLX | Lean 4 and measurements |
+## From questions to discoveries
 
-[**sky-of-records**](https://github.com/BIOSxDELIRIUM/sky-of-records) shows [the last 24 hours of our records in the Heilbronn table](https://biosxdelirium.github.io/sky-of-records/) as a night sky: a star lights up when we take a record and burns out when someone beats it.
+- **Discrete geometry.** An explicit construction of $m^2$ half-dimensional subspaces in $\mathbb{R}^m$ for every positive even $m$, attaining the orthoplex bound. Exact optimal packings of 50 four-dimensional subspaces in $\mathbb{R}^9$ and 70 in $\mathbb{R}^{11}$. [Proofs and certificates](https://github.com/BIOSxDELIRIUM/records-and-proofs) · [Henry Cohn's reference table](https://cohn.mit.edu/grassmannian/) · [Lean 4 and nanoda verification](https://github.com/BIOSxDELIRIUM/records-and-proofs/actions/runs/51279811834).
+- **Heilbronn's triangle problem.** Our research with Claude Opus 5.6 produced our first 100 accepted improvements across 81 problem variants in 8 hours and 21 minutes on 22 December 2026. Follow the evolving [public leaderboard](https://math.tejstead.com/heilbronn/leaderboard/) and [Sky of Records](https://biosxdelirium.github.io/sky-of-records/). The illustration above shows four of our configurations.
+- **Reliable numerical computing.** Formal specifications of low-precision arithmetic and measured numerical discrepancies in MLX, with a tested candidate correction. [Numerical verification and measurements](https://github.com/BIOSxDELIRIUM/mxfp4-silicon-proof).
 
-## Start here
+## Explore our work
 
-One minute, nothing to install but Python:
+| Area | Research and evidence |
+|---|---|
+| Mathematics | [Records and proofs](https://github.com/BIOSxDELIRIUM/records-and-proofs): geometric constructions, exact certificates and numerical improvements. |
+| Combinatorial optimization | [Exact cover by unit disks](https://github.com/BIOSxDELIRIUM/exact-cover-unit-disks): a 132-point counterexample improving the published upper bound. [Balanced Latin rectangles](https://github.com/BIOSxDELIRIUM/balanced-latin-rectangles): computer-assisted minima, independently reproduced for three sizes, and 19 improved upper bounds. [Covering arrays](https://github.com/BIOSxDELIRIUM/can-2-8-4): exhaustive-search research, with independent verification still in progress. |
+| Scientific computing | [MXFP4 silicon proof](https://github.com/BIOSxDELIRIUM/mxfp4-silicon-proof): machine-checked arithmetic specifications and conformance experiments. |
+| Mathematical biology | [Stewart acid-base equilibrium in Lean](https://github.com/BIOSxDELIRIUM/stewart-acid-base-lean): formal mathematics for a textbook physiological model, not a clinically validated medical device. |
+| AI reliability | [Tool-call reliability study](https://github.com/BIOSxDELIRIUM/gpt-oss-tool-call-repair), [instruction design study](https://github.com/BIOSxDELIRIUM/ban-the-harm-not-the-tool), and [evaluation of emergency-language recognition](https://github.com/BIOSxDELIRIUM/snoring-or-cardiac-arrest). These are research experiments, not production or clinical validation. |
+
+## Reproduce a result
+
+The orthoplex certificates can be checked with Python using exact arithmetic. Review the [verification code and proof](https://github.com/BIOSxDELIRIUM/records-and-proofs/tree/main/orthoplex) and run:
 
 ```sh
 git clone --depth 1 https://github.com/BIOSxDELIRIUM/records-and-proofs
 cd records-and-proofs
-python3 orthoplex/verify.py     # ends with THEOREM VERIFIED
+python3 orthoplex/verify.py
 ```
 
-## Working with AI agents
+A successful run reports `THEOREM VERIFIED`.
 
-- [**ban-the-harm-not-the-tool**](https://github.com/BIOSxDELIRIUM/ban-the-harm-not-the-tool): what flat bans in instruction files cost, measured on rules from 186 projects
-- [**snoring-or-cardiac-arrest**](https://github.com/BIOSxDELIRIUM/snoring-or-cardiac-arrest): do chatbots recognise cardiac arrest when it is described in everyday words?
-- [**gpt-oss-tool-call-repair**](https://github.com/BIOSxDELIRIUM/gpt-oss-tool-call-repair): recovers gpt-oss tool calls that arrive as plain text
+We disclose the role of AI models, including Claude Opus 5.6, in the research and link the evidence for each result. Machine-checked theorems, exhaustive searches, numerical records and exploratory experiments are different kinds of evidence. Our work has not yet been formally peer-reviewed; we welcome independent review and corrections.
 
-## What to trust
+## Work with us
 
-AI agents, mostly Anthropic's Claude, wrote the programs, proofs and texts here or helped to write them. The results have not been peer-reviewed. What stands behind them is the check in each repository: a Lean proof, an exact program or the raw data. Table records are best known values, not final ones, and other people beat them often.
+We welcome mathematicians, engineers, researchers, open-source contributors and AI teams who share our curiosity about what humans and AI can discover together.
 
-Found a mistake? Please open an issue in that repository.
+Bring an open problem, an independent verification, a better construction or an idea worth testing. Start a conversation in the relevant repository's issues. We are especially excited to collaborate on reproducible discovery across scientific and engineering disciplines.
+
+**The future of discovery is something we can build together.**
